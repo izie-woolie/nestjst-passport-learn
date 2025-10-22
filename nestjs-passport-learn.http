@@ -1,0 +1,12 @@
+@UrlRoot = http://localhost:3000
+
+GET {{UrlRoot}}/
+
+### Login
+POST {{UrlRoot}}/auth/login
+Content-Type: application/json
+
+{
+	"username": "Moolie",
+	"password": "pwd123"
+}
