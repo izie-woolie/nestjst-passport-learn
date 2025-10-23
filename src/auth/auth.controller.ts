@@ -19,11 +19,8 @@ export class AuthController {
 
   @Post('login')
   @UseGuards(LocalGuard)
-  login(@Body() authPayload: AuthPayloadDto) {
-    const user = this.authService.validateuUser(authPayload);
-
-    if (!user) throw new HttpException('Invalid Credentials', 401);
-    return user;
+  login(@Req() req: Request) {
+    return req.user;
   }
 
   @Get('status')
