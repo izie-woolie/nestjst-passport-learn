@@ -8,5 +8,10 @@ Content-Type: application/json
 
 {
 	"username": "Moolie",
-	"password": "pwd1"
+	"password": "pwd123"
 }
+
+### Status
+GET {{UrlRoot}}/auth/status
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJNb29saWUiLCJpYXQiOjE3NjEyMDgwNzYsImV4cCI6MTc2MTIxMTY3Nn0.BUbs89LDkAlTj01lwSI4QjNU17QTN6beESZXbrKl4sM
